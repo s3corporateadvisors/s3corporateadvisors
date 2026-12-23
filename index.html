@@ -89,12 +89,15 @@
       font-family: var(--font-body);
       background-color: var(--bg-page);
       color: var(--text-primary);
+      overflow-x: clip;
+      max-width: 100%;
       transition: background-color 0.3s ease, color 0.3s ease;
     }
 
     body {
       line-height: 1.6;
-      overflow-x: hidden;
+      overflow-x: clip;
+      max-width: 100%;
       background-image:
         linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
         linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
@@ -1524,6 +1527,127 @@
 
       .hero-3d-wrap {
         height: 330px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 1rem;
+      }
+
+      .nav-inner {
+        height: 64px;
+        gap: 0.5rem;
+      }
+
+      .brand {
+        gap: 0.55rem;
+        font-size: 0.98rem;
+        min-width: 0;
+        flex: 1;
+        white-space: normal;
+      }
+
+      .brand-logo-wrap {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+      }
+
+      .brand-text {
+        min-width: 0;
+        line-height: 1.15;
+      }
+
+      .brand-text span {
+        font-size: 0.58rem;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin-top: 1px;
+      }
+
+      .nav-actions {
+        gap: 0.45rem;
+        flex-shrink: 0;
+      }
+
+      #themeLabel {
+        display: none;
+      }
+
+      .theme-toggle,
+      .mobile-menu-btn {
+        width: 36px;
+        height: 36px;
+        padding: 0;
+      }
+
+      .nav-links {
+        top: 64px;
+        padding: 1rem;
+      }
+
+      .hero {
+        padding: 2.5rem 0 2.25rem;
+      }
+
+      .eyebrow {
+        font-size: 0.72rem;
+        padding: 0.3rem 0.7rem;
+        max-width: 100%;
+        white-space: normal;
+      }
+
+      h1 {
+        font-size: clamp(1.85rem, 8.2vw, 2.35rem);
+      }
+
+      .hero-sub {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+      }
+
+      .hero-3d-wrap {
+        height: 270px;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+
+      .calendar-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .calendar-card,
+      .service-card,
+      .control-panel,
+      .package-card,
+      .process-step,
+      .enquiry-panel,
+      .contact-box {
+        padding: 1.35rem;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .brand {
+        font-size: 0.9rem;
+      }
+
+      .brand-text span {
+        display: none;
       }
     }
   </style>
